@@ -11,6 +11,7 @@ DSGVO-konform und auf Wunsch komplett im eigenen Rechenzentrum.
 
 - **Invoice and document automation:** e-invoices, PDFs and scans checked against orders, delivery notes and contracts
 - **AI data analysis:** business questions on ERP or shop exports, answered with traceable numbers and charts
+- **AI for industrial and building automation:** machine, PLC and building-management data analysed, anomalies flagged and explained in plain language
 - **Secure LLM integration:** agents with human approval, prompt-injection defences, evaluation and cost tracking
 
 ## Projects
@@ -22,8 +23,10 @@ DSGVO-konform und auf Wunsch komplett im eigenen Rechenzentrum.
 
 ## Stack
 
-Python · LangGraph · FastAPI · Pydantic · PostgreSQL / pgvector · OpenAI / Anthropic · MCP · Docker · Azure · TypeScript · C / C++ (4 years embedded)
+**AI and backend:** Python · LangGraph · FastAPI · Pydantic · PostgreSQL / pgvector · OpenAI / Anthropic · MCP · Docker · Azure · TypeScript
+
+**Automation background (since 2020):** industrial and building automation (PLC, zenon SCADA, BACnet, Modbus) · embedded C++ on STM32 and Linux · industrial data analysis with Python
 
 ## Contact
 
-Website: _coming soon_ 
+Website: _coming soon_
